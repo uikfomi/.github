@@ -18,9 +18,14 @@ Java 17+, JavaFX 21, MySQL 8, JDBC puro, HikariCP, Maven e JUnit 5. Os projetos 
 
 ## 👥 Equipe
 
-- [@JKeyrrison](https://github.com/JKeyrrison) — integrante da organização e colaborador do projeto.
 
-Outras contribuições e integrantes podem ser adicionados conforme forem confirmados.
+| Integrante | Função Principal | Atribuições no Projeto |
+| :--- | :--- | :--- |
+| **John** (`@Keyrrison`) | Front-end | Desenvolvimento das telas, integração com o backend e usabilidade. |
+| **Júlio** (`@julionasc08-spec`) | GitHub & Backend | Gestão do repositório, versionamento, integração e regras de negócio. |
+| **João** (`@joaomarquirosgs`) | Backend | Lógica da aplicação, arquitetura do sistema e tela de login. |
+| **Luana** | UI/UX Design | Identidade visual, prototipagem (Figma) e experiência do usuário. |
+| **Arthur** | Backend | Modelagem do banco de dados, criptografia e persistência de dados. |
 
 ---
 
